@@ -4,7 +4,7 @@
 
 ## 바로 보기
 
-- 페이지: https://YOUR-ID.github.io/lunch-map/
+- 페이지: https://eminoart.github.io/lunch-map/
 - 가게 목록: [places.md](places.md)
 
 ## 가게를 더하는 방법
