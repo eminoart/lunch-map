@@ -1,0 +1,11 @@
+body {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+
+h1 {
+  color: navy;
+}
