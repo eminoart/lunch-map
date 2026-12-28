@@ -4,7 +4,7 @@
 
 ## 바로 보기
 
-- 페이지: https://eminoart.github.io/lunch-map/
+- 페이지: https://YOUR-ID.github.io/lunch-map/
 - 가게 목록: [places.md](places.md)
 
 ## 가게를 더하는 방법
@@ -12,6 +12,7 @@
 1. `places.md`를 열어요.
 2. 표 맨 아래에 **한 줄**을 더해요.
 3. 모든 칸을 채워요.
+4. 가격은 직접 확인한 값만 적어요.
 
 ## 만드는 사람
 
