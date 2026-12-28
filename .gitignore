@@ -1,0 +1,9 @@
+# 비밀 정보
+.env
+
+# 개인정보가 든 표
+*.xlsx
+
+# 컴퓨터가 만드는 파일
+.DS_Store
+Thumbs.db
